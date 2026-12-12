@@ -4,7 +4,8 @@ export default defineAstroPaperConfig({
   site: {
     url: "https://zhuyikun996.github.io",
     title: "Yikun's Blog",
-    description: "Personal blog powered by AstroPaper and GitHub Pages.",
+    description:
+      "Yikun 的个人技术博客：记录软件架构、AI Agent 工程实践与技术思考 | Notes on software architecture and AI Agent engineering.",
     author: "zhuyikun996",
     profile: "https://github.com/zhuyikun996",
     ogImage: "default-og.jpg",
